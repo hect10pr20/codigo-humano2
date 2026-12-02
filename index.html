@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Página educativa sobre la Cultura de la Paz, el cambio climático y el cuidado del medio ambiente.">
+    <meta name="description" content="Página educativa sobre la Cultura de la Paz y el cambio climático.">
     <title>Cultura de la Paz | Un futuro en armonía</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -72,23 +73,24 @@
         .menu {
             display: flex;
             align-items: center;
-            gap: 30px;
+            gap: 35px;
         }
 
         .menu a {
-            font-size: 13px;
+            font-size: 14px;
             color: var(--gris);
             transition: 0.3s;
         }
 
         .menu a:hover {
             color: var(--verde);
+            transform: translateY(-3px);
         }
 
         .menu .boton-menu {
             background: var(--verde);
             color: #102218;
-            padding: 10px 20px;
+            padding: 10px 22px;
             border-radius: 30px;
             font-weight: 700;
         }
@@ -105,11 +107,7 @@
             align-items: center;
             justify-content: center;
             text-align: center;
-            background:
-                linear-gradient(rgba(8, 23, 14, 0.82), rgba(8, 23, 14, 0.94)),
-                url("imagenes/fondo.jpg");
-            background-size: cover;
-            background-position: center;
+            background: linear-gradient(rgba(8, 23, 14, 0.82), rgba(8, 23, 14, 0.94));
         }
 
         .hero-contenido {
@@ -196,10 +194,8 @@
         }
 
         .introduccion {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 55px;
-            align-items: center;
+            max-width: 900px;
+            margin: auto;
         }
 
         .introduccion h3 {
@@ -212,10 +208,6 @@
             margin-bottom: 15px;
             font-size: 14px;
         }
-
-
-
-
 
         .valores {
             background: var(--fondo-secundario);
@@ -265,7 +257,7 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 45px;
-            align-items: center;
+            align-items: start;
         }
 
         .clima-contenido h3 {
@@ -285,6 +277,7 @@
             border-left: 4px solid var(--verde);
             border-radius: 8px;
             margin-top: 20px;
+            font-size: 14px;
         }
 
         .dato strong {
@@ -295,18 +288,22 @@
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 15px;
-            margin-top: 20px;
         }
 
         .efecto {
-            padding: 17px;
+            padding: 22px;
             background: #1A3022;
             border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .efecto:hover {
+            transform: translateY(-5px);
         }
 
         .efecto h4 {
             color: var(--verde);
-            margin-bottom: 5px;
+            margin-bottom: 8px;
         }
 
         .efecto p {
@@ -357,7 +354,7 @@
 
         .reflexion {
             text-align: center;
-            padding: 75px 25px;
+            padding: 85px 25px;
             background: linear-gradient(120deg, #174C35, #1A3022);
         }
 
@@ -385,20 +382,21 @@
 
         .recurso {
             background: var(--fondo-secundario);
-            overflow: hidden;
+            padding: 30px;
             border-radius: 16px;
             border: 1px solid rgba(115, 224, 70, 0.12);
+            transition: 0.3s;
         }
 
-
-
-        .recurso-info {
-            padding: 22px;
+        .recurso:hover {
+            transform: translateY(-6px);
+            border-color: var(--verde);
         }
 
         .recurso-info h3 {
             margin-bottom: 10px;
-            font-size: 17px;
+            font-size: 18px;
+            color: var(--verde);
         }
 
         .recurso-info p {
@@ -411,6 +409,10 @@
             color: var(--verde);
             font-size: 13px;
             font-weight: 700;
+        }
+
+        .enlace:hover {
+            text-decoration: underline;
         }
 
         .fuentes {
@@ -447,61 +449,6 @@
             overflow-wrap: anywhere;
         }
 
-        .qr {
-            text-align: center;
-            background: var(--verde-fondo);
-        }
-
-        .qr-contenido {
-            max-width: 650px;
-            margin: auto;
-            padding: 40px;
-            border-radius: 20px;
-            background: var(--fondo-secundario);
-            border: 1px solid rgba(115, 224, 70, 0.25);
-        }
-
-        #codigoQR {
-            background: white;
-            width: 180px;
-            min-height: 180px;
-            padding: 10px;
-            margin: 25px auto;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        #codigoQR img {
-            max-width: 100%;
-        }
-
-        .qr p {
-            color: var(--gris);
-            font-size: 13px;
-        }
-
-        .integrantes {
-            margin-top: 30px;
-            padding: 20px;
-            border: 1px dashed var(--verde);
-            border-radius: 12px;
-            color: var(--gris);
-            font-size: 13px;
-        }
-
-        .integrantes input {
-            display: block;
-            width: 100%;
-            margin-top: 10px;
-            padding: 12px;
-            border: 1px solid #45634D;
-            background: #0D1913;
-            color: white;
-            border-radius: 8px;
-            font-family: inherit;
-        }
-
         footer {
             background: #080F0B;
             padding: 35px 25px;
@@ -532,11 +479,7 @@
 
         @media (max-width: 850px) {
             .menu {
-                gap: 12px;
-            }
-
-            .menu a {
-                font-size: 11px;
+                gap: 18px;
             }
 
             .introduccion,
@@ -567,7 +510,7 @@
             }
 
             .menu a {
-                font-size: 10px;
+                font-size: 12px;
             }
 
             .hero {
@@ -590,49 +533,12 @@
             .tarjeta {
                 padding: 25px;
             }
-
-            .qr-contenido {
-                padding: 25px 15px;
-            }
         }
-      
-.menu {
-    display: flex;
-    align-items: center;
-    gap: 35px;
-}
-
-.menu a {
-    font-size: 14px;
-    color: var(--gris);
-    transition: 0.3s;
-}
-
-.menu a:hover {
-    color: var(--verde);
-    transform: translateY(-3px);
-}
-
-.menu .boton-menu {
-    background: var(--verde);
-    color: #102218;
-    padding: 10px 22px;
-    border-radius: 30px;
-    font-weight: 700;
-}
-
-.menu .boton-menu:hover {
-    background: var(--verde-claro);
-    color: #102218;
-}
-
     </style>
 </head>
 
 <body>
 
-<header>
-  
 <header>
     <nav class="navbar">
         <a href="inicio.html" class="logo">CULTURA<span>+</span></a>
@@ -641,20 +547,6 @@
             <a href="inicio.html">Inicio</a>
             <a href="desarrollo.html">Desarrollo</a>
             <a href="cierre.html" class="boton-menu">Cierre</a>
-        </div>
-    </nav>
-</header>
-
-    <nav class="navbar">
-        <a href="#inicio" class="logo">CULTURA<span>+</span></a>
-
-        <div class="menu">
-            <a href="#inicio">Inicio</a>
-            <a href="#cultura">Cultura de paz</a>
-            <a href="#clima">Cambio climático</a>
-            <a href="#acciones">Acciones</a>
-            <a href="#recursos">Recursos</a>
-            <a href="#qr" class="boton-menu">Código QR</a>
         </div>
     </nav>
 </header>
@@ -694,31 +586,34 @@
             </div>
 
             <div class="introduccion">
-                <div>
-                    <h3>La paz se construye todos los días</h3>
+                <h3>La paz se construye todos los días</h3>
 
-                    <p>
-                        La Cultura de la Paz es un conjunto de valores,
-                        actitudes, comportamientos y formas de vida que
-                        rechazan la violencia y promueven el respeto
-                        de los derechos humanos.
-                    </p>
+                <p>
+                    La Cultura de la Paz es un conjunto de valores,
+                    actitudes, comportamientos y formas de vida que
+                    rechazan la violencia y promueven el respeto
+                    de los derechos humanos.
+                </p>
 
-                    <p>
-                        Busca solucionar los conflictos mediante el
-                        diálogo, la cooperación y la comprensión,
-                        fomentando relaciones basadas en la igualdad,
-                        la justicia y la solidaridad.
-                    </p>
+                <p>
+                    Busca solucionar los conflictos mediante el
+                    diálogo, la cooperación y la comprensión,
+                    fomentando relaciones basadas en la igualdad,
+                    la justicia y la solidaridad.
+                </p>
 
-                    <p>
-                        No significa solamente vivir sin guerras,
-                        sino aprender a resolver nuestras diferencias
-                        de manera pacífica y respetuosa.
-                    </p>
-                </div>
+                <p>
+                    No significa solamente vivir sin guerras,
+                    sino aprender a resolver nuestras diferencias
+                    de manera pacífica y respetuosa.
+                </p>
 
-
+                <p>
+                    También implica participar activamente en
+                    nuestra comunidad, respetar las opiniones
+                    de los demás y promover condiciones que
+                    permitan a todas las personas vivir con dignidad.
+                </p>
             </div>
 
         </div>
@@ -856,43 +751,40 @@
                     </div>
                 </div>
 
-                <div>
+                <div class="efectos">
 
-                    <div class="efectos">
-
-                        <div class="efecto">
-                            <h4>Ambientales</h4>
-                            <p>
-                                Sequías, inundaciones, pérdida de
-                                biodiversidad y aumento de temperaturas.
-                            </p>
-                        </div>
-
-                        <div class="efecto">
-                            <h4>Sociales</h4>
-                            <p>
-                                Desigualdad, desplazamientos y
-                                conflictos por recursos naturales.
-                            </p>
-                        </div>
-
-                        <div class="efecto">
-                            <h4>Económicos</h4>
-                            <p>
-                                Daños a cultivos, viviendas,
-                                infraestructura y actividades productivas.
-                            </p>
-                        </div>
-
-                        <div class="efecto">
-                            <h4>Calidad de vida</h4>
-                            <p>
-                                Riesgos para la salud, alimentación,
-                                disponibilidad de agua y bienestar.
-                            </p>
-                        </div>
-
+                    <div class="efecto">
+                        <h4>Ambientales</h4>
+                        <p>
+                            Sequías, inundaciones, pérdida de
+                            biodiversidad y aumento de temperaturas.
+                        </p>
                     </div>
+
+                    <div class="efecto">
+                        <h4>Sociales</h4>
+                        <p>
+                            Desigualdad, desplazamientos y
+                            conflictos por recursos naturales.
+                        </p>
+                    </div>
+
+                    <div class="efecto">
+                        <h4>Económicos</h4>
+                        <p>
+                            Daños a cultivos, viviendas,
+                            infraestructura y actividades productivas.
+                        </p>
+                    </div>
+
+                    <div class="efecto">
+                        <h4>Calidad de vida</h4>
+                        <p>
+                            Riesgos para la salud, alimentación,
+                            disponibilidad de agua y bienestar.
+                        </p>
+                    </div>
+
                 </div>
 
             </div>
@@ -967,8 +859,8 @@
                 <small>04 / INFORMACIÓN COMPLEMENTARIA</small>
                 <h2>Recursos digitales</h2>
                 <p>
-                    Material visual y fuentes de información
-                    para comprender mejor la Cultura de la Paz
+                    Conoce organizaciones y plataformas que
+                    ofrecen información sobre la Cultura de la Paz
                     y el cuidado ambiental.
                 </p>
             </div>
@@ -976,51 +868,44 @@
             <div class="recursos-grid">
 
                 <article class="recurso">
-
-
                     <div class="recurso-info">
-                        <h3>Infografía ambiental</h3>
+                        <h3>Información ambiental</h3>
                         <p>
-                            Coloca una infografía que explique
-                            las causas y consecuencias del
-                            cambio climático.
+                            Consulta información sobre las causas,
+                            consecuencias y posibles soluciones
+                            del cambio climático.
                         </p>
                         <a href="https://www.un.org/es/climatechange"
-                           target="_blank" class="enlace">
+                           target="_blank" rel="noopener noreferrer" class="enlace">
                             Consultar información →
                         </a>
                     </div>
                 </article>
 
                 <article class="recurso">
-
-
                     <div class="recurso-info">
-                        <h3>Convivencia pacífica</h3>
+                        <h3>Educación y Cultura de Paz</h3>
                         <p>
-                            Agrega una imagen que represente
-                            la cooperación, el respeto y la
-                            igualdad entre las personas.
+                            Aprende sobre educación, derechos humanos,
+                            convivencia pacífica y desarrollo sostenible.
                         </p>
                         <a href="https://www.unesco.org/es"
-                           target="_blank" class="enlace">
+                           target="_blank" rel="noopener noreferrer" class="enlace">
                             Visitar UNESCO →
                         </a>
                     </div>
                 </article>
 
                 <article class="recurso">
-
-
                     <div class="recurso-info">
-                        <h3>Material audiovisual</h3>
+                        <h3>Paz y seguridad</h3>
                         <p>
-                            Inserta un video educativo sobre
-                            el cambio climático o la importancia
-                            de construir una cultura de paz.
+                            Conoce las iniciativas internacionales
+                            que buscan promover la paz y la seguridad
+                            entre las sociedades.
                         </p>
                         <a href="https://www.un.org/es/peace-and-security"
-                           target="_blank" class="enlace">
+                           target="_blank" rel="noopener noreferrer" class="enlace">
                             Conocer más →
                         </a>
                     </div>
@@ -1048,7 +933,9 @@
                     <h3>Organización de las Naciones Unidas (ONU)</h3>
                     <p>Información sobre paz, seguridad y derechos humanos.</p>
                     <a href="https://www.un.org/es/"
-                       target="_blank">https://www.un.org/es/</a>
+                       target="_blank" rel="noopener noreferrer">
+                        https://www.un.org/es/
+                    </a>
                 </div>
 
                 <div class="fuente">
@@ -1058,7 +945,9 @@
                         y desarrollo sostenible.
                     </p>
                     <a href="https://www.unesco.org/es"
-                       target="_blank">https://www.unesco.org/es</a>
+                       target="_blank" rel="noopener noreferrer">
+                        https://www.unesco.org/es
+                    </a>
                 </div>
 
                 <div class="fuente">
@@ -1068,7 +957,9 @@
                         relacionadas con el cambio climático.
                     </p>
                     <a href="https://www.un.org/es/climatechange"
-                       target="_blank">https://www.un.org/es/climatechange</a>
+                       target="_blank" rel="noopener noreferrer">
+                        https://www.un.org/es/climatechange
+                    </a>
                 </div>
 
                 <div class="fuente">
@@ -1078,18 +969,10 @@
                         sostenibilidad y protección ambiental.
                     </p>
                     <a href="https://www.unep.org/es"
-                       target="_blank">https://www.unep.org/es</a>
+                       target="_blank" rel="noopener noreferrer">
+                        https://www.unep.org/es
+                    </a>
                 </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="qr" id="qr">
-        <div class="contenedor">
-
-            <div class="qr-contenido">
-
 
             </div>
         </div>
@@ -1112,8 +995,6 @@
 
 <a href="#inicio" class="volver" aria-label="Volver al inicio">↑</a>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
-
 </body>
 </html>
+
